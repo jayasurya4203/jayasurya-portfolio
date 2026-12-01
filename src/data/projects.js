@@ -23,7 +23,7 @@ export const projects = [
       "Grounded tutor chat with refusal and an offline deterministic engine",
     ],
     contribution:
-      "Designed and built the full stack: ingestion and chunking, hybrid retrieval, Gemini + offline providers, gap diagnosis, plan scheduler, FastAPI API and the React dashboard. Built with Qoder AI pair-programming.",
+      "Designed and built the full stack: ingestion and chunking, hybrid retrieval, Gemini + offline providers, gap diagnosis, plan scheduler, FastAPI API and the React dashboard.",
     tech: ["FastAPI", "React", "Tailwind CSS", "SQLite", "Gemini", "RAG"],
     highlights: [
       { label: "Document types", value: "3" },
@@ -32,7 +32,7 @@ export const projects = [
     ],
     github: "https://github.com/jayasurya4203/gapfinder-ai",
     live: "https://gapfinder-ai-m9ok.onrender.com",
-    note: "Built with Qoder AI pair-programming.",
+    note: "",
     accent: "from-sky-500 via-blue-600 to-indigo-700",
   },
   {
