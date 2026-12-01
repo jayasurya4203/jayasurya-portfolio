@@ -1,0 +1,51 @@
+export const skillGroups = [
+  {
+    key: "programming",
+    title: "Programming",
+    icon: "code",
+    blurb: "Languages I reach for when solving problems.",
+    items: ["C", "C++", "Python", "Java", "JavaScript", "PHP"],
+  },
+  {
+    key: "frontend",
+    title: "Frontend",
+    icon: "monitor",
+    blurb: "Interfaces that feel fast, clear and responsive.",
+    items: ["HTML", "CSS", "Bootstrap", "React.js", "Tailwind CSS", "Vite"],
+  },
+  {
+    key: "backend",
+    title: "Backend",
+    icon: "server",
+    blurb: "APIs and services that hold the product together.",
+    items: ["Python", "Flask", "FastAPI", "Node.js", "Express.js", "REST APIs"],
+  },
+  {
+    key: "databases",
+    title: "Databases",
+    icon: "database",
+    blurb: "Modelling and querying data across engines.",
+    items: ["MySQL", "SQLite", "MongoDB", "SQL Server", "Oracle", "Prisma"],
+  },
+  {
+    key: "aiml",
+    title: "AI / ML",
+    icon: "sparkles",
+    blurb: "Applying models where they solve a real problem.",
+    items: ["Machine Learning", "NLP", "Generative AI", "RAG", "Gemini API", "Data Analysis"],
+  },
+  {
+    key: "cloud",
+    title: "Cloud & DevOps",
+    icon: "cloud",
+    blurb: "Shipping and keeping things running.",
+    items: ["Git & GitHub", "Render", "Vercel", "AWS basics", "DevOps basics"],
+  },
+  {
+    key: "other",
+    title: "Foundations",
+    icon: "layers",
+    blurb: "The fundamentals behind the frameworks.",
+    items: ["OOPs", "Data Structures", "Problem Solving", "System Design basics"],
+  },
+];
